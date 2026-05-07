@@ -1,7 +1,7 @@
 package menu;
 
 import java.util.Scanner;
-import model.ProdutoInutil;
+import model.Eletronicos;
 
 public class Menu {
 

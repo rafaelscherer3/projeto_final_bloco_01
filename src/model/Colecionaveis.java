@@ -1,10 +1,10 @@
 package model;
 
-public class ProdutoMenosUtil extends Produto {
+public class Colecionaveis extends Produto {
 
 	private String nivelEnganacao;
 
-	public ProdutoMenosUtil(int id, String nome, float preco, int estoque, int categoria,
+	public Colecionaveis(int id, String nome, float preco, int estoque, int categoria,
 			String nivelEnganacao) {
 
 		super(id, nome, preco, estoque, categoria);

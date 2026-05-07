@@ -2,27 +2,38 @@ package model;
 
 public class Eletronicos extends Produto {
 
-	private String nivelInutilidade;
+	private String marca;
+	private String garantia;
 
 	public Eletronicos(int id, String nome, float preco, int estoque, int categoria,
-			String nivelInutilidade) {
+			String marca, String garantia) {
 
 		super(id, nome, preco, estoque, categoria);
-		this.nivelInutilidade = nivelInutilidade;
+		this.marca = marca;
+		this.garantia = garantia;
 	}
 
-	public String getNivelInutilidade() {
-		return nivelInutilidade;
+	public String getMarca() {
+		return marca;
 	}
 
-	public void setNivelInutilidade(String nivelInutilidade) {
-		this.nivelInutilidade = nivelInutilidade;
+	public void setMarca(String marca) {
+		this.marca = marca;
+	}
+
+	public String getGarantia() {
+		return garantia;
+	}
+
+	public void setGarantia(String garantia) {
+		this.garantia = garantia;
 	}
 
 	@Override
 	public void visualizar() {
 		super.visualizar();
-		System.out.println("Nível de inutilidade: " + this.nivelInutilidade);
+		System.out.println("Marca: " + this.marca);
+		System.out.println("Garantia: " + this.garantia);
 	}
 
 }

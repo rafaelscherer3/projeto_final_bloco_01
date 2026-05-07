@@ -2,27 +2,38 @@ package model;
 
 public class Colecionaveis extends Produto {
 
-	private String nivelEnganacao;
+	private String material;
+	private String raridade;
 
 	public Colecionaveis(int id, String nome, float preco, int estoque, int categoria,
-			String nivelEnganacao) {
+			String material, String raridade) {
 
 		super(id, nome, preco, estoque, categoria);
-		this.nivelEnganacao = nivelEnganacao;
+		this.material = material;
+		this.raridade = raridade;
 	}
 
-	public String getNivelEnganacao() {
-		return nivelEnganacao;
+	public String getMaterial() {
+		return material;
 	}
 
-	public void setNivelEnganacao(String nivelEnganacao) {
-		this.nivelEnganacao = nivelEnganacao;
+	public void setMaterial(String material) {
+		this.material = material;
+	}
+
+	public String getRaridade() {
+		return raridade;
+	}
+
+	public void setRaridade(String raridade) {
+		this.raridade = raridade;
 	}
 
 	@Override
 	public void visualizar() {
 		super.visualizar();
-		System.out.println("Nível de enganação: " + this.nivelEnganacao);
+		System.out.println("Material: " + this.material);
+		System.out.println("Raridade: " + this.raridade);
 	}
 
 }

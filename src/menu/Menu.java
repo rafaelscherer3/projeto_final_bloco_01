@@ -1,7 +1,7 @@
-
-package projeto_final_bloco_01;
+package menu;
 
 import java.util.Scanner;
+import model.ProdutoInutil;
 
 public class Menu {
 
@@ -13,7 +13,7 @@ public class Menu {
 
 		System.out.println("_______________________________________________________");
 		System.out.println("|                                                     |");
-		System.out.println("|                 MERCADO UTILIDADES                  |");
+		System.out.println("|                 MERCADO inUTILIDADES                  |");
 		System.out.println("|                                                     |");
 		System.out.println("|                                                     |");
 		System.out.println("_______________________________________________________");
